@@ -1,0 +1,26 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "booking_clicks": {
+      ".read": false,
+      ".write": false,
+      "$clickId": {
+        ".read": false,
+        ".write": "!data.exists() && newData.exists()",
+        ".validate": "newData.hasChildren(['platformId', 'city', 'timestamp', 'stayId', 'stayName', 'stayType', 'platformName', 'totalPrice', 'nightlyPrice', 'currency', 'nights', 'guests', 'lang']) && newData.child('platformId').isString() && newData.child('platformId').val().length > 0 && newData.child('city').isString() && newData.child('city').val().length > 0 && newData.child('timestamp').isString() && newData.child('timestamp').val().length >= 10 && newData.child('totalPrice').isNumber() && newData.child('nightlyPrice').isNumber() && newData.child('nights').isNumber() && newData.child('nights').val() > 0 && newData.child('guests').isNumber() && newData.child('guests').val() > 0 && (!newData.hasChild('affiliateApplied') || newData.child('affiliateApplied').isBoolean()) && (!newData.hasChild('clickId') || newData.child('clickId').isString()) && (!newData.hasChild('priceShown') || newData.child('priceShown').isNumber()) && (!newData.hasChild('propertyName') || newData.child('propertyName').isString()) && (!newData.hasChild('platform') || newData.child('platform').isString())"
+      }
+    },
+    "favorites": {
+      ".read": false,
+      ".write": false,
+      "$sessionId": {
+        ".read": "$sessionId.length >= 16",
+        ".write": false,
+        "$stayId": {
+          ".write": "$sessionId.length >= 16 && (!newData.exists() || (newData.child('stayId').isString() && newData.child('city').isString() && newData.child('stayId').val() === $stayId))"
+        }
+      }
+    }
+  }
+}

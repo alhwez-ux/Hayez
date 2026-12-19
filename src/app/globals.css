@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-navy-950: #07111d;
+  --color-navy-900: #0c1c31;
+  --color-navy-800: #132844;
+  --color-navy-700: #1c3d62;
+  --color-ink: #14283c;
+  --color-muted: #5c7082;
+  --color-sand: #f4f7f7;
+  --color-line: #e2eaec;
+  --color-tiffany-50: #eefbf9;
+  --color-tiffany-100: #d5f6f2;
+  --color-tiffany-200: #a9ebe4;
+  --color-tiffany-300: #6fdcd2;
+  --color-tiffany-400: #2ec4b6;
+  --color-tiffany-500: #14b8a6;
+  --color-tiffany-600: #0e9488;
+  --color-tiffany-700: #0f766e;
+  --color-gold-50: #fbf6ec;
+  --color-gold-100: #f4e4c4;
+  --color-gold-500: #c9842a;
+  --color-gold-700: #8a5a12;
+  --shadow-card: 0 18px 50px -28px rgb(12 28 49 / 0.55);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.65;
+}
+
+html[lang="en"] body {
+  font-family: var(--font-jakarta), var(--font-cairo), "Segoe UI", sans-serif;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #a9ebe4;
+  color: #0c1c31;
+}
+
+.shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 90rem;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 40rem) {
+  .shell {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .shell {
+    padding-inline: 2rem;
+  }
+}
+
+input,
+select {
+  max-width: 100%;
+}
+
+input[type="range"] {
+  min-width: 0;
+  accent-color: #14b8a6;
+}
+
+#results {
+  scroll-margin-top: 5.5rem;
+}

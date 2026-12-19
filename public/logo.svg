@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" fill="none">
+  <rect width="420" height="280" rx="36" fill="#F4F7F7"/>
+  <g transform="translate(178 28)">
+    <path fill="#0C1C31" d="M32 5.5 11 24.2h7.2V52h11.4V35.2h4.8V52H45.8V24.2H53L32 5.5Z"/>
+    <rect x="24.2" y="37.2" width="8.2" height="8.2" rx="1.4" fill="#EFFFFC"/>
+    <path fill="#2EC4B6" d="M36.6 30.8h13.1c.86 0 1.66.46 2.08 1.2l4.02 7.1-4.02 7.1c-.42.74-1.22 1.2-2.08 1.2H36.6c-.86 0-1.66-.46-2.08-1.2l-4.02-7.1 4.02-7.1c.42-.74 1.22-1.2 2.08-1.2Z"/>
+    <circle cx="42.4" cy="39.1" r="2.05" fill="#fff"/>
+  </g>
+  <text x="210" y="168" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="54" font-weight="800" fill="#0C1C31">حايز</text>
+  <text x="210" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="800" fill="#0C1C31">Hayez</text>
+</svg>
